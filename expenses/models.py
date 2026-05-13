@@ -11,6 +11,7 @@ CATEGORY_CHOICES = [
     ('other', 'Other'),
 ]
 
+
 class Expense(models.Model):
 
     title = models.CharField(max_length=200)
